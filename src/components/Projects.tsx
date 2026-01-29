@@ -28,6 +28,19 @@ export default function Projects() {
       ],
       githubUrl: "https://github.com/Ekram2004/dev-showcase-api",
     },
+    {
+      title: "SwiftLink: High-Performance Analytics Engine",
+      description:
+        "An enterprise-grade URL shortener designed for sub-2ms redirection latency. Built using Hexagonal Architecture to separate core business logic from infrastructure concerns.",
+      tags: ["TypeScript", "Fastify", "Redis", "Docker"],
+      features: [
+        "Deterministic Base62 encoding (56.8B unique collision-free URLs)",
+        "Cache-Aside pattern with Redis for high-concurrency redirects",
+        "B-Tree Indexing & Query Optimization for O(1) lookups",
+        "Asynchronous analytics processing to prevent I/O blocking",
+      ],
+      githubUrl: "https://github.com/Ekram2004/Swiftlink-backend",
+    },
   ];
 
   return (

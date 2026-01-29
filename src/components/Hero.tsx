@@ -1,5 +1,5 @@
-import React from 'react';
-import { Terminal, ChevronRight } from 'lucide-react';
+import React from "react";
+import { Terminal, ChevronRight } from "lucide-react";
 
 export default function Hero() {
   return (

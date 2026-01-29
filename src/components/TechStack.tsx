@@ -6,7 +6,7 @@ export default function TechStack() {
     {
       title: "Backend Runtime",
       icon: <Server className="text-emerald-500" size={24} />,
-      tools: ["Node.js", "Express", "NestJS", "TypeScript"],
+      tools: ["Node.js", "Express", "Fastify", "TypeScript"],
       description:
         "Building event-driven, non-blocking APIs and microservices.",
     },
@@ -19,7 +19,7 @@ export default function TechStack() {
     {
       title: "Infrastructure",
       icon: <Cloud className="text-emerald-500" size={24} />,
-      tools: ["Docker", "AWS (EC2/S3)", "GitHub Actions", "Linux"],
+      tools: ["Docker", "GitHub Actions", "Git"],
       description: "Containerization and CI/CD pipeline automation.",
     },
   ];
