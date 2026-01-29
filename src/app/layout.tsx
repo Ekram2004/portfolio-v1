@@ -3,8 +3,9 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 
 export const metadata: Metadata = {
-  title: "Fullstack | Node.js Engineer",
-  description: "Portfolio of a Backend focused Software Engineer",
+  title: "Ekram Asrar | Backend Software Engineer",
+  description:
+    "4th Year Software Engineering Student specializing in Node.js, PostgreSQL, and Scalable API Architecture.",
 };
 
 export default function RootLayout({
